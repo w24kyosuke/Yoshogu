@@ -1,0 +1,38 @@
+{
+  "language": "Yoshogu",
+  "version": "0.1.0",
+  "examples": [
+    {
+      "id": "ex01",
+      "theme": "コピュラ（ze）と言語名の導入",
+      "yoshogu": "Chi ze yoshogu.",
+      "gloss": "this be Yoshogu",
+      "en": "This is Yoshogu.",
+      "ja": "これが与称具（Yoshogu）である。"
+    },
+    {
+      "id": "ex02",
+      "theme": "Bフレーム（空間前置）＋ 進行相連鎖（ze zai）",
+      "yoshogu": "Nai a, yoshogu ze zai son.",
+      "gloss": "in 1SG, Yoshogu be PROG exist",
+      "en": "Within me, Yoshogu is existing.",
+      "ja": "私の中で、与称具は存在し続けている。"
+    },
+    {
+      "id": "ex03",
+      "theme": "B条件フレーム（yak）＋ Cモダリティ（ka）＋ 未来（jan）＋ 所有（u）",
+      "yoshogu": "Yak chi ka son, a jan u ki.",
+      "gloss": "if this may exist, 1SG will have 3SG.N",
+      "en": "If this may exist, I will have it.",
+      "ja": "もしこれが存在しうるなら、私はそれを持つだろう。"
+    },
+    {
+      "id": "ex04",
+      "theme": "関係代名詞（so）＋ 過去（jung）＋ Cモダリティ（gyon）",
+      "yoshogu": "Pi so jung son gyon ze chi.",
+      "gloss": "that REL PST exist tend-to be this",
+      "en": "That which existed tends to be this.",
+      "ja": "かつて存在したそれは、これである傾向がある。"
+    }
+  ]
+}
